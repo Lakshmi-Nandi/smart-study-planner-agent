@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study Planner Agent",
+  "description": "An AI-powered document analyzer and scheduler that transforms your syllabus into a balanced daily study plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
